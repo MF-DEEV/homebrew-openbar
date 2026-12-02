@@ -1,20 +1,20 @@
 # SPDX-License-Identifier: GPL-3.0-or-later
-# Openbar's cask in the MF-DEEV/homebrew-openbar tap. Tools/bump-packages.sh
+# Openbar's cask in the wrr-studio/homebrew-openbar tap. Tools/bump-packages.sh
 # fills in the version and checksum and pushes it to the tap on each release.
 
 cask "openbar" do
-  version "3.9.0"
-  sha256 "13a25f0ab6ba883ecfc7c80ee763f835d9eaa6773d7ab1c32af968c47f1f2ce4"
+  version "3.10.0"
+  sha256 "d28a7b17580dbce558715fe2bc421109b4a1ef007c6097634fea00e26b55d826"
 
-  url "https://github.com/MF-DEEV/Openbar/releases/download/v#{version}/Openbar-#{version}.dmg"
+  url "https://github.com/wrr-studio/OpenBar/releases/download/v#{version}/Openbar-#{version}.dmg"
   name "Openbar"
   desc "Dynamic Island for the notch with your AI coding agents' sessions"
-  homepage "https://github.com/MF-DEEV/Openbar"
+  homepage "https://github.com/wrr-studio/OpenBar"
 
   # Every Mac release so far is a GitHub pre-release, which the default
   # strategy skips; Mac tags are v<version>, Windows and Linux tags differ.
   livecheck do
-    url "https://github.com/MF-DEEV/Openbar"
+    url "https://github.com/wrr-studio/OpenBar"
     regex(/^v(\d+(?:\.\d+)+(?:-[\w.]+)?)$/i)
     strategy :github_releases do |json, regex|
       json.map do |release|
